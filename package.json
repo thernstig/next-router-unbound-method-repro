@@ -5,6 +5,7 @@
   "scripts": {
     "lint:repro": "oxlint --type-aware --config oxlint.json repro.tsx",
     "lint:control": "oxlint --type-aware --config oxlint.json control.tsx",
+    "lint:properties": "oxlint --type-aware --config oxlint.json properties.tsx",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

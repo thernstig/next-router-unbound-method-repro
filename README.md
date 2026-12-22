@@ -18,12 +18,18 @@ with code 1.
 
 ```sh
 npm run lint:control
+npm run lint:properties
 npm run typecheck
 ```
 
-Both commands exit with code 0. [control.tsx](./control.tsx) uses the same
-hook and navigation calls, but declares `this: void` on the two methods via
-a local interface. There's no type assertion or lint suppression.
+Both variants use the same hook and navigation calls as the original.
+Only the local interface differs:
+
+- [control.tsx](./control.tsx) declares `push` and `replace` as methods with `this: void`.
+- [properties.tsx](./properties.tsx) declares them as function properties.
+
+Both variants pass linting without type assertions or lint suppressions.
+All three examples pass type checking.
 
 The lockfile pins Next.js 16.6.0-canary.28, Oxlint 1.98.0, tsrs 7.1.0 and
 TypeScript 6.0.3. Tested with Node.js 26.13.1 and npm 11.20.0.
