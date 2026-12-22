@@ -1,0 +1,23 @@
+{
+  "name": "next-router-unbound-method-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:repro": "oxlint --type-aware --config oxlint.json repro.tsx",
+    "lint:control": "oxlint --type-aware --config oxlint.json control.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.6.0-canary.28",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.10",
+    "@types/react": "19.3.2",
+    "@types/react-dom": "19.3.0",
+    "oxlint": "1.98.0",
+    "tsrs": "7.1.0",
+    "typescript": "6.0.3"
+  }
+}
